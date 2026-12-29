@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://hibrh.github.io/masahif-preview/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/adarisa/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/hero-card.jpg</image:loc></image:image>
@@ -13,7 +13,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/adarisa/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/adarisa/plates/q902-text.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-page.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-5b.jpg</image:loc></image:image>
@@ -37,12 +37,12 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ce-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/v318-incipit.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sh-text.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ml-yunus.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-011.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/tn-sad.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-juz1.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ai-r23.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-met4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ml-yunus.jpg</image:loc></image:image>
-    <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/tn-sad.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh557-lines.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh564.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh564-colo.jpg</image:loc></image:image>
@@ -58,13 +58,13 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-colo.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-040.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-120.jpg</image:loc></image:image>
+    <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/tn-waqf.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-rabat.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-bl7.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ai-r24.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-met3.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-getty2.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-getty3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/tn-waqf.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/anat.jpg</image:loc></image:image>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/marini/</loc><lastmod>2026-12-28</lastmod>
@@ -149,85 +149,85 @@
   <url><loc>https://hibrh.github.io/masahif-preview/adarisa/qarawiyyin902/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/adarisa/plates/q902-text.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/almeria/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/almeria/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/alm-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/alm-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/uppsala/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/uppsala/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-page.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-spread.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/madina/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/madina/</loc><lastmod>2026-12-29</lastmod>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/munich/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/munich/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-5b.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-100b.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-note.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/cordoba538/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/murabitun/cordoba538/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cor-text.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ghattus578/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ghattus578/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/g578-colo.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/g578-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/g578-spread.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ceuta/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ceuta/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ce-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ce-page.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/valencia/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/valencia/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/v318-incipit.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/v318-colo.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/v318-shahada.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/sharishi/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/sharishi/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sh-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sh-page.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/murtada/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/murtada/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-juz1.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-rabat.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-bl7.jpg</image:loc></image:image>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-29</lastmod>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ghattus/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/ghattus/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh557-page.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh557-lines.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh564.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh564-colo.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh-table.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/murri/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/murri/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mr-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mr-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/anon/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/anon/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/an573.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/an598.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/malaga/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/malaga/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ml-yunus.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/seville/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/seville/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-011.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-040.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-120.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/sv-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/abuishaq/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/abuishaq/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ai-r23.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/ai-r24.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/tinmal/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/tinmal/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/tn-sad.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/tn-waqf.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/pink/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/muwahhidun/pink/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-met4.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-met3.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/pk-getty2.jpg</image:loc></image:image>
@@ -389,7 +389,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/adarisa/../../adarisa/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/adarisa/../../adarisa/plates/q902-text.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/en/murabitun/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/en/murabitun/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/murabitun/../../murabitun/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/murabitun/../../murabitun/plates/alm-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/murabitun/../../murabitun/plates/upp-page.jpg</image:loc></image:image>
@@ -522,7 +522,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/alawi/../../alawi/plates/mh-page.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/alawi/../../alawi/plates/mh-cert.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/en/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/en/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/../adarisa/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/../murabitun/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/en/../muwahhidun/plates/hero-card.jpg</image:loc></image:image>
@@ -544,7 +544,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-spread.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/en/murabitun/madina/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/en/murabitun/madina/</loc><lastmod>2026-12-29</lastmod>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/en/murabitun/munich/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-5b.jpg</image:loc></image:image>
@@ -578,7 +578,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-rabat.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-bl7.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/en/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/en/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-29</lastmod>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/en/muwahhidun/ghattus/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh557-page.jpg</image:loc></image:image>
@@ -774,7 +774,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/adarisa/../../adarisa/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/adarisa/../../adarisa/plates/q902-text.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/fr/murabitun/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/fr/murabitun/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/murabitun/../../murabitun/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/murabitun/../../murabitun/plates/alm-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/murabitun/../../murabitun/plates/upp-page.jpg</image:loc></image:image>
@@ -907,7 +907,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/alawi/../../alawi/plates/mh-page.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/alawi/../../alawi/plates/mh-cert.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/fr/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/fr/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/../adarisa/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/../murabitun/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/fr/../muwahhidun/plates/hero-card.jpg</image:loc></image:image>
@@ -929,7 +929,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-spread.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/fr/murabitun/madina/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/fr/murabitun/madina/</loc><lastmod>2026-12-29</lastmod>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/fr/murabitun/munich/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-5b.jpg</image:loc></image:image>
@@ -963,7 +963,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-rabat.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-bl7.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/fr/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/fr/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-29</lastmod>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/fr/muwahhidun/ghattus/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh557-page.jpg</image:loc></image:image>
@@ -1159,7 +1159,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/adarisa/../../adarisa/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/adarisa/../../adarisa/plates/q902-text.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/es/murabitun/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/es/murabitun/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/murabitun/../../murabitun/plates/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/murabitun/../../murabitun/plates/alm-text.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/murabitun/../../murabitun/plates/upp-page.jpg</image:loc></image:image>
@@ -1292,7 +1292,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/alawi/../../alawi/plates/mh-page.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/alawi/../../alawi/plates/mh-cert.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/es/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/es/</loc><lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/../adarisa/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/../murabitun/plates/hero-card.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/es/../muwahhidun/plates/hero-card.jpg</image:loc></image:image>
@@ -1314,7 +1314,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-spread.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/upp-colo.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/es/murabitun/madina/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/es/murabitun/madina/</loc><lastmod>2026-12-29</lastmod>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/es/murabitun/munich/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/murabitun/plates/cd-5b.jpg</image:loc></image:image>
@@ -1348,7 +1348,7 @@
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-rabat.jpg</image:loc></image:image>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/mt-bl7.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://hibrh.github.io/masahif-preview/es/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-28</lastmod>
+  <url><loc>https://hibrh.github.io/masahif-preview/es/muwahhidun/ibnmarzuq/</loc><lastmod>2026-12-29</lastmod>
   </url>
   <url><loc>https://hibrh.github.io/masahif-preview/es/muwahhidun/ghattus/</loc><lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://hibrh.github.io/masahif-preview/muwahhidun/plates/gh557-page.jpg</image:loc></image:image>

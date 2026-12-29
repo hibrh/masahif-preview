@@ -7,12 +7,12 @@
 window.MS_FIELDS = {
  adarisa:{ qarawiyyin902:{d:'at'} },
  murabitun:{
-  almeria:{d:'ok'}, munich:{d:'ok'}, cordoba538:{d:'ok'}, uppsala:{d:'ok'}, madina:{d:''} },
+  almeria:{d:'ok'}, munich:{d:'ok'}, cordoba538:{d:'ok'}, uppsala:{d:'ok'}, madina:{s:'no', d:'ok', c:'', p:'no', cd:'12 ذو الحجة 488هـ · 1095م'} },
  muwahhidun:{
   murtada:{d:'ok', w:'hb'}, sharishi:{d:'ok'}, ceuta:{d:'ok'}, ghattus578:{d:'ok'}, valencia:{d:'ok'}, seville:{d:'ok'},
   pink:{d:'at', w:'hb', cd:'غير مذكور؛ وُقف في صفر 650هـ، فنسخه قبل ذلك'},
   abuishaq:{d:'at', w:'hb', cd:'غير مذكور؛ وُقفت في 22 شعبان 635هـ، فنسخها قبل ذلك'},
-  malaga:{d:'', w:'hb'}, tinmal:{d:'', w:'hb', cd:'632هـ؛ أما 649هـ فتاريخ وقفها'},
+  malaga:{d:'ok', w:'hb'}, tinmal:{d:'ok', w:'hb', cd:'632هـ؛ أما 649هـ فتاريخ وقفها'},
   murri:{d:'ok'}, ghattus:{d:'ok'}, ibnmarzuq:{d:''}, anon:{d:'ok'} },
  marini:{
   yaqub:{d:'ok', w:'kh hb'}, aqsa:{d:''}, houston:{d:'ok'},
